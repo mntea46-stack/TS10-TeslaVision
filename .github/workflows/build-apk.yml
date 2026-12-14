@@ -1,3 +1,4 @@
+
 name: Build Tesla Vision 3D APK
 
 on:
@@ -28,9 +29,9 @@ jobs:
 
       - name: Extract Android project ZIP
         run: |
-          test -f TESLA-VISION-3D.zip
+          test -f TESLA-VISION-3D-CAR-READY.zip
           mkdir -p project
-          unzip -q TESLA-VISION-3D.zip -d project
+          unzip -q TESLA-VISION-3D-CAR-READY.zip -d project
           test -f project/settings.gradle.kts
           test -f project/app/build.gradle.kts
 
@@ -40,7 +41,7 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Tesla-Vision-3D-APK
+          name: Tesla-Vision-3D-CAR-READY-APK
           path: project/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 14
