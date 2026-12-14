@@ -1,4 +1,4 @@
-name: test -f TESLA-VISION-3D-CAR-READY.zip
+name: Build Tesla Vision 3D APK
 
 on:
   push:
